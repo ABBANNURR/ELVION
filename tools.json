@@ -58,5 +58,75 @@
     "url": "https://mobiletechfrp.blogspot.com/?m=1",
     "short": "MT",
     "date": "2026-12-06"
+  },
+  {
+    "name": "Odin3",
+    "category": "Samsung",
+    "version": "3.14.4 (listed on source page)",
+    "size": "Windows utility",
+    "description": "Samsung firmware flashing utility. Open the vnROM guide for the listed downloads and usage notes; verify model and firmware compatibility first.",
+    "url": "https://vnrom.net/2016/06/huong-dan-su-dung-odin-de-nang-cap-ha-cap-chay-lai-rom-goc-root-recovery-cho-cac-thiet-bi-samsung/",
+    "short": "OD",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Frija",
+    "category": "Firmware",
+    "version": "Source page",
+    "size": "Windows utility",
+    "description": "Samsung stock firmware download utility. The source page explains usage and provides its download route.",
+    "url": "https://vnrom.net/2022/05/huong-dan-su-dung-frija-tool/",
+    "short": "FJ",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "FUDDY",
+    "category": "Firmware",
+    "version": "Source page",
+    "size": "Windows utility",
+    "description": "Samsung Galaxy stock firmware download tool. Visit the original vnROM article for details and download information.",
+    "url": "https://vnrom.net/2022/07/fuddy/",
+    "short": "FD",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "SP Flash Tool",
+    "category": "MTK",
+    "version": "Source page",
+    "size": "Windows utility",
+    "description": "MediaTek firmware flashing utility. Use the original guide and confirm the exact device firmware package before flashing.",
+    "url": "https://vnrom.net/2016/06/huong-dan-su-dung-sp-flashtool-chay-rom-cho-chip-mediatek/",
+    "short": "SP",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Piranha Tool",
+    "category": "GSM Tools",
+    "version": "Source page",
+    "size": "Windows utility",
+    "description": "Service utility referenced by vnROM for supported BIN flashing workflows. Check current compatibility and source integrity.",
+    "url": "https://vnrom.net/2016/06/huong-dan-su-dung-piranha-tool-de-flash-file-bin/",
+    "short": "PI",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "ASUS Flash Tool",
+    "category": "Firmware",
+    "version": "Source page",
+    "size": "Windows utility",
+    "description": "Firmware flashing utility for supported ASUS devices. Open the source guide for download information.",
+    "url": "https://vnrom.net/2016/06/huong-dan-dung-asus-flashtool-de-rom-goc-cho-cac-dong-may-zenfone-zenpad/",
+    "short": "AS",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Samsung Android USB Driver",
+    "category": "USB Drivers",
+    "version": "Official",
+    "size": "Windows driver",
+    "description": "Official Samsung USB driver for Windows, referenced in the vnROM Odin guide.",
+    "url": "https://developer.samsung.com/android-usb-driver",
+    "short": "SD",
+    "date": "2026-12-06"
   }
 ]
