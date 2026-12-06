@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "name": "Android SDK Platform-Tools",
+    "category": "Android Utilities",
+    "version": "Latest",
+    "size": "Official package",
+    "description": "ADB and Fastboot utilities from Android Developers for authorised device diagnostics and servicing.",
+    "url": "https://developer.android.com/tools/releases/platform-tools",
+    "short": "ADB",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Samsung Smart Switch",
+    "category": "Samsung",
+    "version": "Official",
+    "size": "PC / Mac",
+    "description": "Samsung's official application for device data transfer and supported software recovery workflows.",
+    "url": "https://www.samsung.com/us/support/owners/app/smart-switch",
+    "short": "SS",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Google Account Recovery",
+    "category": "Account Recovery",
+    "version": "Official support",
+    "size": "Web service",
+    "description": "Recover access to your own Google Account through Google's official recovery process.",
+    "url": "https://accounts.google.com/signin/recovery",
+    "short": "G",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Android Help",
+    "category": "Diagnostics",
+    "version": "Official support",
+    "size": "Web service",
+    "description": "Official Android troubleshooting and device support information.",
+    "url": "https://support.google.com/android/",
+    "short": "AH",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "vnROM Resource Website",
+    "category": "Firmware",
+    "version": "Reference",
+    "size": "Website",
+    "description": "Browse the original publisher's Android ROM, firmware and technical articles. Verify files and compatibility at source.",
+    "url": "https://vnrom.net/",
+    "short": "VR",
+    "date": "2026-12-06"
+  },
+  {
+    "name": "Mobile Tech Blog",
+    "category": "GSM Tools",
+    "version": "Reference",
+    "size": "Website",
+    "description": "Original technician blog with tool announcements and device-service posts. Verify publisher, licence and supported models.",
+    "url": "https://mobiletechfrp.blogspot.com/?m=1",
+    "short": "MT",
+    "date": "2026-12-06"
+  }
+]
