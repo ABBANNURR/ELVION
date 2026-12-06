@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Sitemap: https://king-abdul-gsm-tools.onrender.com/sitemap.xml
